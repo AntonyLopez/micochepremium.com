@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Micochepremium - Tu coche ideal, sin límites</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;family=Outfit:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#e64a19", // Deep orange/red from the CTA
+              "background-light": "#ffffff",
+              "background-dark": "#0f172a",
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Outfit", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.75rem",
+              'xl': '1.25rem',
+            },
+          },
+        },
+      };
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-display { font-family: 'Outfit', sans-serif; }
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.7) 100%);
+        }
+        .sold-stamp {
+            transform: rotate(-15deg);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="bg-black text-white py-2 px-6 flex justify-between items-center text-xs">
+<div class="flex space-x-4">
+<a class="hover:text-primary transition-colors" href="#"><i class="material-icons-outlined text-sm align-middle">facebook</i></a>
+<a class="hover:text-primary transition-colors" href="#"><i class="material-icons-outlined text-sm align-middle">camera_alt</i></a>
+<a class="hover:text-primary transition-colors" href="#"><i class="material-icons-outlined text-sm align-middle">X</i></a>
+</div>
+<div class="hidden md:flex space-x-6">
+<span>📞 +34 900 000 000</span>
+<span>📍 Madrid, España</span>
+</div>
+</div>
+<nav class="sticky top-0 z-50 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0 flex items-center">
+<span class="text-2xl font-display font-extrabold tracking-tighter">micoche<span class="text-primary">premium</span>.com</span>
+</div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">COCHES</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">COMPRAMOS TU COCHE</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">SOBRE NOSOTROS</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">MÁS SERVICIOS</a>
+<button class="bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 px-5 py-2.5 rounded-full text-sm font-bold hover:bg-primary dark:hover:bg-primary dark:hover:text-white transition-all">
+                        CONTACTO
+                    </button>
+<button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" id="theme-toggle">
+<span class="material-icons-outlined text-xl">dark_mode</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<header class="relative h-[70vh] w-full overflow-hidden bg-slate-900">
+<img alt="High-end sports car in a showroom" class="absolute inset-0 w-full h-full object-cover opacity-60" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCj8vBfniuJbPlQqZtXNAZa7IOB4ju9t2rdMHW_-H-w8y-H__vIv-AIac55Du9SDViPGN_SNMAhDrXqlXr9usO_dvxzb01HXMnlqUuDqFw777JqlXhsVouNJ-C8sNth8PKRZs_cU8NUmhQZq2qhY20ePZrzcyl1nZvLomgUytvzwPek9qnHxbVJs6aRGfmtdqoHOPWB3JiMQ2KDNuw7vDBtDDPGIPxt-JjEY8w6iDJjb2YD-v7NHuJ-P23XZjPo7sjkZczZ8uXZL4z-GbM"/>
+<div class="absolute inset-0 hero-overlay flex flex-col items-center justify-center text-center px-4">
+<h1 class="text-4xl md:text-7xl font-display font-extrabold text-white mb-6 tracking-tight">
+                Tu coche ideal, <span class="text-primary">sin límites</span>
+</h1>
+<p class="text-lg md:text-xl text-slate-200 max-w-2xl mb-10 font-light">
+                Si no está en nuestro stock, lo buscamos y lo traemos para ti. Especialistas en vehículos premium de ocasión.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<a class="bg-primary text-white px-8 py-4 rounded-full font-bold text-lg hover:scale-105 transition-transform shadow-lg shadow-primary/30" href="#stock">
+                    BUSCA ENTRE NUESTROS COCHES
+                </a>
+<a class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/20 transition-all" href="#">
+                    SOLICITAR INFORMACIÓN
+                </a>
+</div>
+</div>
+</header>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-12 relative z-10">
+<div class="bg-gradient-to-r from-slate-800 to-slate-900 dark:from-slate-700 dark:to-slate-800 rounded-2xl p-8 md:p-12 text-white flex flex-col md:flex-row items-center justify-between shadow-2xl border border-white/10">
+<div class="mb-6 md:mb-0">
+<p class="text-slate-400 font-medium uppercase tracking-widest text-xs mb-2">Empezar septiembre estrenando,</p>
+<h2 class="text-3xl md:text-5xl font-display font-bold">SIENTA BIEN</h2>
+</div>
+<div class="text-center md:text-right">
+<span class="text-5xl md:text-6xl font-display font-extrabold text-primary">+4.000</span>
+<p class="text-slate-400">coches en el radar para ti</p>
+</div>
+</div>
+</div>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16" id="stock">
+<div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-6">
+<div>
+<h2 class="text-3xl font-display font-extrabold mb-2">Vehículos destacados</h2>
+<p class="text-slate-500 dark:text-slate-400">Explora nuestra selección exclusiva de vehículos listos para entrega inmediata.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="text-sm font-medium text-slate-500">Ordenar por:</span>
+<select class="rounded-lg border-slate-200 dark:border-slate-700 dark:bg-slate-800 text-sm focus:ring-primary focus:border-primary">
+<option>Precio (menor a mayor)</option>
+<option>Precio (mayor a menor)</option>
+<option>Más recientes</option>
+<option>Menos kilómetros</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group bg-white dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 hover:shadow-2xl transition-all duration-300">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="Porsche Macan S" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwKy8rVJQQq0RTPixRzi1WuEy_eV77P_3hQ9qgTxHA0x47_I4tPvR6F1DiShvcqw998_7u3yR8RVHI2r6x4PWPp3m4k7hKTCbErSf6uT61RWzaDo-jwIkIhO0Aws6xz-_Ea6GLVpEELgc1aWvwgQ84xTbFbCqqmxxTd8wPOJ4otYexu7EctSbsbS_VGUdv2LzfLojApmwejlC_Dy36_e952Pb-bCbiF3mV25bG809OsI3DMouQ4JtchtVjYz7i_K5V5Mutx2uAf6YksKc"/>
+<div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-xs font-bold">DISPONIBLE</div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h3 class="text-xl font-bold font-display">Porsche Macan S</h3>
+<p class="text-sm text-slate-500">Macan S Sport Edition</p>
+</div>
+</div>
+<div class="grid grid-cols-4 gap-2 mb-6">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center">
+<i class="material-icons-outlined text-sm block text-slate-400">calendar_today</i>
+<span class="text-[10px] font-bold">2014</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center">
+<i class="material-icons-outlined text-sm block text-slate-400">speed</i>
+<span class="text-[10px] font-bold">200k KM</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center">
+<i class="material-icons-outlined text-sm block text-slate-400">local_gas_station</i>
+<span class="text-[10px] font-bold">Diesel</span>
+</div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center">
+<i class="material-icons-outlined text-sm block text-slate-400">bolt</i>
+<span class="text-[10px] font-bold">264 CV</span>
+</div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 uppercase font-bold tracking-wider">Precio</p>
+<p class="text-2xl font-extrabold text-slate-900 dark:text-white">31.900€</p>
+</div>
+<div class="flex space-x-2">
+<button class="p-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+<i class="material-icons-outlined text-lg">phone</i>
+</button>
+<button class="p-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+<i class="material-icons-outlined text-lg">mail</i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group bg-white dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 opacity-80">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="MINI Cooper SD" class="w-full h-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtNDsMQ47w7gW6UInDQ2KXSCCheEE9wc6bC_JCISmrSWrQbuX-3vtUlSM5jkm9SHwRwue-54ie0nl9sH9BDC0hYPkcjc768lN7x_r5K4zHH4pfme0aCY-rkkCDk3DXmiHvIMrC9ClcZUU-rHqiJ-nv_Doo9KqdXZHKE8wqQCSVSC6MBHJrvi2Cy3cYyLSg6bwqD5wcMrnIdYyhqu9EU5ajfxz8zQkBumZ3eUm3u1J2Gh_RhYJxJDX9Ff-I2nS37J_8zZhRUeDTVEgpWrI"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="sold-stamp border-4 border-primary text-primary px-6 py-2 font-display font-black text-4xl tracking-widest uppercase bg-white/90">VENDIDO</div>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-display">MINI Cooper SD</h3>
+<p class="text-sm text-slate-500 mb-4">Cabrio Pack John Cooper Works</p>
+<div class="grid grid-cols-4 gap-2 mb-6">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">calendar_today</i><span class="text-[10px] font-bold">2014</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">speed</i><span class="text-[10px] font-bold">174k KM</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">local_gas_station</i><span class="text-[10px] font-bold">Diesel</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">bolt</i><span class="text-[10px] font-bold">112 CV</span></div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<p class="text-2xl font-extrabold text-slate-400 line-through">14.000€</p>
+<span class="text-sm font-medium text-slate-400">No disponible</span>
+</div>
+</div>
+</div>
+<div class="group bg-white dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 hover:shadow-2xl transition-all duration-300">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="Porsche 911" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyz_gOPw0Fv2gpXPS19_Uf8B8L4keD8ql8adiTSwRGjZHlyd1bBAhjjCIIpYjl89rqMMdIzkr3Bt0sCggU_exgt64yuS06IY6A0BuLFehvNDqmXeOcoAHnd3zQUTEfwZ2GISWp4Y9XWIj022zt1WzW9RJ2cFU3zcyjwNOIu9NTnSW3vronXTpTGHR2mdJuZgX-XjYEDnYoK3Zk_D9x4u7z-p5Q8uB0Rk2vFPiFcj-EOxWVo6s2_O-rDBcSy2ic774jHxYE_QHWDR-sSzQ"/>
+<div class="absolute top-4 right-4 bg-yellow-400 text-slate-900 px-3 py-1 rounded-full text-xs font-bold">-2.500€</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-display">Porsche 911 Carrera S</h3>
+<p class="text-sm text-slate-500 mb-4">911 Carrera S Amarillo</p>
+<div class="grid grid-cols-4 gap-2 mb-6">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">calendar_today</i><span class="text-[10px] font-bold">2020</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">speed</i><span class="text-[10px] font-bold">25k KM</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">local_gas_station</i><span class="text-[10px] font-bold">Gasolina</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">bolt</i><span class="text-[10px] font-bold">450 CV</span></div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 line-through">77.990€</p>
+<p class="text-2xl font-extrabold text-primary">75.490€</p>
+</div>
+<div class="flex space-x-2">
+<button class="bg-primary text-white p-2 rounded-full hover:bg-orange-700 transition-colors">
+<i class="material-icons-outlined text-lg">whatsapp</i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group bg-white dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 hover:shadow-2xl transition-all duration-300">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="BMW Series 5" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYeXKAlYYXNXurXv6tUKd3J-do62KbmUouMk47qnypJkp5h4-CG317C16Z1pkQwnfLGm4wg9T-EZjuEnRyCZwCHzWBTCf1g7SavrLq21OWFIGqybayz7x8qNQ-DPoKHr6glEajm_Gw6zs5edxB5qLr5el0HcwIiN4yPtsze5PfjXz68ELeHxDKL4aKZrLE-9MBD5nV4VPjnCCULE1lVeTRaliY3I8rLJ-NW5BElJqbpIJRgCGoi5lYE8HVByLmNb53tuOvrcjBG3MspvE"/>
+<div class="absolute top-4 left-4 bg-emerald-500 text-white px-3 py-1 rounded-full text-xs font-bold">RECIÉN LLEGADO</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-display">BMW Serie 5 M550d</h3>
+<p class="text-sm text-slate-500 mb-4">xDrive M Sport Touring</p>
+<div class="grid grid-cols-4 gap-2 mb-6">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">calendar_today</i><span class="text-[10px] font-bold">2018</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">speed</i><span class="text-[10px] font-bold">82k KM</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">local_gas_station</i><span class="text-[10px] font-bold">Diesel</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">bolt</i><span class="text-[10px] font-bold">400 CV</span></div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 uppercase font-bold tracking-wider">Precio</p>
+<p class="text-2xl font-extrabold text-slate-900 dark:text-white">45.900€</p>
+</div>
+<div class="flex space-x-2">
+<button class="p-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+<i class="material-icons-outlined text-lg">phone</i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group bg-white dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 hover:shadow-2xl transition-all duration-300">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="Audi RS6" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHL5TMSJZiBmtIkG7KNyfRa9QgClcFOFaiXqmFw52KlQGTVdV_214zDsl4Yp4GByokKxPbU4BLoauHeqAs5cRoMuL_jCnljDSJNzlnMb75Ocx8GHO0Eq5V3k3cVQzWtx8GRPU4ZN9cN8T1tKonynWACt9CRuN0K6rsYALQ35ChkMErkvdxVXlF8sps5K5vLs3JSbAJNix0xowIhr4tik4LR--v2rTDl6wuoG1jvUyPpUUlN57brAB2DXYbOonoHhLHcKtb3IKRDfZ36Mo"/>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-display">Audi RS6 Avant</h3>
+<p class="text-sm text-slate-500 mb-4">Performance V8 TFSI</p>
+<div class="grid grid-cols-4 gap-2 mb-6">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">calendar_today</i><span class="text-[10px] font-bold">2021</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">speed</i><span class="text-[10px] font-bold">15k KM</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">local_gas_station</i><span class="text-[10px] font-bold">Hybrid</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">bolt</i><span class="text-[10px] font-bold">600 CV</span></div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<div>
+<p class="text-xs text-slate-400 uppercase font-bold tracking-wider">Precio</p>
+<p class="text-2xl font-extrabold text-slate-900 dark:text-white">124.900€</p>
+</div>
+<div class="flex space-x-2">
+<button class="p-2 rounded-full border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors">
+<i class="material-icons-outlined text-lg">visibility</i>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="group bg-white dark:bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700 opacity-80">
+<div class="relative overflow-hidden aspect-[4/3]">
+<img alt="Mercedes AMG GT" class="w-full h-full object-cover grayscale" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA93Z-rnPvdJ5ata89CV22J_yngXvzUWiv8LHRInfYqlBRkGSkRzpBE-JBjoCmjt9rRwqj70R840c9wLKTVJBjPosZnrofhgOaVTXET-YTzBSi7RSX1Nhs-VvuQF4uC5ZuEz0WxAMhYKrJZRfO4lmfvKa-Qufp4LLI1hzLoNJj5VsGzD5jtj0uQc5_iA1RUs1jAxg1t1kouC389l8bWnyvpwzMazcDdo7ALPxIy2rzhYuKEnwVlLY4yM8xKxnC07jnLJylzIkiSWuzByAU"/>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="sold-stamp border-4 border-primary text-primary px-6 py-2 font-display font-black text-4xl tracking-widest uppercase bg-white/90">VENDIDO</div>
+</div>
+</div>
+<div class="p-6">
+<h3 class="text-xl font-bold font-display">Mercedes-AMG GT</h3>
+<p class="text-sm text-slate-500 mb-4">Coupé V8 Biturbo</p>
+<div class="grid grid-cols-4 gap-2 mb-6">
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">calendar_today</i><span class="text-[10px] font-bold">2017</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">speed</i><span class="text-[10px] font-bold">45k KM</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">local_gas_station</i><span class="text-[10px] font-bold">Gasolina</span></div>
+<div class="bg-slate-50 dark:bg-slate-900/50 p-2 rounded text-center"><i class="material-icons-outlined text-sm block text-slate-400">bolt</i><span class="text-[10px] font-bold">476 CV</span></div>
+</div>
+<div class="flex items-center justify-between border-t border-slate-100 dark:border-slate-700 pt-4">
+<p class="text-2xl font-extrabold text-slate-400 line-through">89.000€</p>
+<span class="text-sm font-medium text-slate-400">No disponible</span>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="bg-white dark:bg-slate-800 text-slate-900 dark:text-white border-2 border-slate-200 dark:border-slate-700 px-10 py-4 rounded-full font-bold hover:bg-slate-50 dark:hover:bg-slate-700 transition-all">
+                CARGAR MÁS VEHÍCULOS
+            </button>
+</div>
+</main>
+<section class="bg-slate-100 dark:bg-slate-900 py-20">
+<div class="max-w-4xl mx-auto px-4 text-center">
+<h2 class="text-4xl font-display font-extrabold mb-6">¿Buscas algo específico?</h2>
+<p class="text-lg text-slate-600 dark:text-slate-400 mb-10">
+                Nuestro equipo de expertos localiza por ti el vehículo que desees, encargándose de toda la gestión, revisión y logística. La tranquilidad de un premium, sin complicaciones.
+            </p>
+<a class="inline-block bg-primary text-white px-10 py-5 rounded-full font-bold text-lg hover:shadow-xl hover:scale-105 transition-all" href="#">
+                CUÉNTANOS QUÉ BUSCAS
+            </a>
+</div>
+</section>
+<footer class="bg-white dark:bg-slate-950 pt-20 pb-10 border-t border-slate-100 dark:border-slate-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<div class="col-span-1 md:col-span-1">
+<span class="text-2xl font-display font-extrabold tracking-tighter mb-6 block">micoche<span class="text-primary">premium</span>.com</span>
+<p class="text-slate-500 text-sm leading-relaxed mb-6">
+                        Su concesionario de confianza especializado en la importación y venta de vehículos de media y alta gama. Calidad garantizada.
+                    </p>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-900 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#"><i class="material-icons-outlined">facebook</i></a>
+<a class="w-10 h-10 rounded-full bg-slate-100 dark:bg-slate-900 flex items-center justify-center text-slate-600 dark:text-slate-400 hover:bg-primary hover:text-white transition-all" href="#"><i class="material-icons-outlined">camera_alt</i></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6">Enlaces Rápidos</h4>
+<ul class="space-y-4 text-slate-500 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Coches en Stock</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Compramos tu coche</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Coches a la carta</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Financiación</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Legal</h4>
+<ul class="space-y-4 text-slate-500 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Aviso Legal</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Política de Privacidad</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Política de Cookies</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Términos y Condiciones</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6">Newsletter</h4>
+<p class="text-slate-500 text-sm mb-4">Recibe las últimas novedades y ofertas exclusivas.</p>
+<form class="flex flex-col gap-3">
+<input class="bg-slate-50 dark:bg-slate-900 border-none rounded-lg px-4 py-3 text-sm focus:ring-2 focus:ring-primary" placeholder="Tu email" type="email"/>
+<button class="bg-slate-900 dark:bg-white dark:text-slate-900 text-white font-bold py-3 rounded-lg hover:bg-primary dark:hover:bg-primary dark:hover:text-white transition-colors" type="submit">SUSCRIBIRME</button>
+</form>
+</div>
+</div>
+<div class="border-t border-slate-100 dark:border-slate-900 pt-10 text-center">
+<p class="text-slate-400 text-xs uppercase tracking-widest font-medium">© 2024 Micochepremium.com - Todos los derechos reservados</p>
+</div>
+</div>
+</footer>
+<script>
+        const themeToggleBtn = document.getElementById('theme-toggle');
+        const icon = themeToggleBtn.querySelector('.material-icons-outlined');
+        // Simple theme switcher
+        themeToggleBtn.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            if (document.documentElement.classList.contains('dark')) {
+                icon.textContent = 'light_mode';
+            } else {
+                icon.textContent = 'dark_mode';
+            }
+        });
+    </script>
+
+</body></html>
